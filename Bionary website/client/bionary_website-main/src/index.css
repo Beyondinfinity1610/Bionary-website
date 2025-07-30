@@ -1,0 +1,191 @@
+/* ============================= */
+/*          TAILWIND BASE       */
+/* ============================= */
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+
+/* ============================= */
+/*     CUSTOM CSS VARIABLES     */
+/* ============================= */
+/* Define custom neon and space-themed colors */
+
+
+/* ============================= */
+/*   STUNNING BACKGROUND SETUP  */
+/* ============================= */
+
+/* Gradient animated background for the body */
+
+/* Glowing radial overlays using ::before */
+
+/* Floating particles using ::after */
+
+/* Optional animated grid pattern layer */
+
+
+/* ============================= */
+/*       KEYFRAME ANIMATIONS    */
+/* ============================= */
+
+/* Gradient shifting animation */
+
+/* Background pulse effect */
+
+/* Particle float drift animation */
+
+/* Animated grid movement */
+
+/* Glitching animation */
+
+/* Floating bounce effect */
+
+/* Pulse zoom effect */
+
+/* Text gradient animation */
+
+/* Border gradient animation */
+
+
+/* ============================= */
+/*         NEON EFFECTS         */
+/* ============================= */
+
+/* Neon cyan glow */
+
+/* Neon violet glow */
+
+/* Neon pink glow */
+
+
+/* ============================= */
+/*        GRADIENT TEXT         */
+/* ============================= */
+/* Applies animated linear gradient fill to text */
+
+
+/* ============================= */
+/*     ANIMATED BORDER STYLE    */
+/* ============================= */
+/* Glowing animated border wrapper for elements */
+
+
+/* ============================= */
+/*     COMPONENT ANIMATIONS     */
+/* ============================= */
+
+/* Floating up and down animation */
+
+/* Pulse scaling animation */
+
+/* Glitchy movement effect */
+
+
+/* ============================= */
+/*       SCROLLBAR STYLING      */
+/* ============================= */
+
+/* Customize width and track style */
+
+/* Thumb gradient and hover effect */
+
+
+/* ============================= */
+/*      TEXT SELECTION STYLE    */
+/* ============================= */
+
+/* Background + text color for selected content */
+
+
+/* ============================= */
+/*         FOCUS STYLING        */
+/* ============================= */
+
+/* Universal focus outline with glow */
+
+
+/* ============================= */
+/*    DARK MODE ADJUSTMENTS     */
+/* ============================= */
+
+/* Override background for dark theme */
+
+
+/* ============================= */
+/*   RESPONSIVE OPTIMIZATIONS   */
+/* ============================= */
+
+/* Particle + grid resizing on small screens */
+
+
+/* ============================= */
+/*   PERFORMANCE OPTIMIZATION   */
+/* ============================= */
+
+/* Force border-box model */
+
+/* Enable smooth transition globally */
+
+
+/* ============================= */
+/*  CUSTOM UTILITY CLASSES @layer utilities  */
+/* ============================= */
+
+/* Text shadow utility */
+
+/* Backdrop blur utility */
+
+/* Glassmorphism utility */
+
+
+/* ============================= */
+/*     BASE STYLES @layer base  */
+/* ============================= */
+
+/* Universal border color */
+
+/* Dark/light theme backgrounds and text */
+
+/* Smooth scroll on HTML */
+
+
+/* ============================= */
+/* COMPONENT STYLES @layer components */
+/* ============================= */
+
+/* Reusable gradient text with Tailwind */
+
+/* Consistent glass card with blur */
+
+/* Interactive hover cards with scaling and shadow */
+
+/* Neon box shadow for effects */
+
+/* CSS gradient clipped text */
+
+
+/* ============================= */
+/* ADDITIONAL UTILITIES @layer utilities */
+/* ============================= */
+
+/* Hide scrollbars completely */
+
+/* Custom scrollbar for all modes */
+
+/* Animate gradient effect */
+
+/* Smooth transitions for dark mode */
+
+/* Scroll fade-in effect */
+
+/* Hover glow effect */
+
+/* Floating animation reused */
+
+/* Theme color transitions */
+
+
+/* ============================= */
+/*         END OF FILE          */
+/* ============================= */
